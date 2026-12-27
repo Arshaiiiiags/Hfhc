@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">دایورا</string>
+    <string name="tagline">بهتر برنامه‌ریزی کن. بهتر زندگی کن.</string>
+    <string name="widget_name">امروز در دایورا</string>
+    <string name="widget_description">نمایش کارهای امروز و میزان پیشرفت.</string>
+    <string name="notification_channel_name">یادآورهای دایورا</string>
+    <string name="notification_channel_desc">یادآور برای کارها، اهداف، عادت‌ها و رویدادها.</string>
+</resources>

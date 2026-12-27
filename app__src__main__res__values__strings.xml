@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DAYORA</string>
+    <string name="tagline">Plan Better. Live Better.</string>
+    <string name="widget_name">DAYORA Today</string>
+    <string name="widget_description">Shows today\'s tasks and progress.</string>
+    <string name="notification_channel_name">DAYORA Reminders</string>
+    <string name="notification_channel_desc">Reminders for tasks, goals, habits, and events.</string>
+</resources>
